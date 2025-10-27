@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LE CHAT NOR 75 IDF COFFEE SHOP</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+</head>
+<body>
+    <header class="luxury-header">
+        <div class="header-content">
+            <div class="logo-container">
+                <h1 class="brand-logo">LE CHAT NOR</h1>
+                <div class="logo-subtitle">
+                    <span class="subtitle-line">75 IDF</span>
+                    <span class="subtitle-line">COFFEE SHOP</span>
+                </div>
+            </div>
+            <p class="brand-tagline">Premium Quality • Paris</p>
+        </div>
+        <div class="header-stats">
+            <span>🚀 Livraison 24/7</span>
+            <span>🔒 Discrétion Garantie</span>
+            <span>⭐ 4.9/5</span>
+        </div>
+    </header>
+
+    <nav class="category-nav">
+        <button class="nav-btn active" data-category="doux">🌙 Doux</button>
+        <button class="nav-btn" data-category="festif">🎉 Festif</button>
+        <button class="nav-btn" data-category="contact">📱 Contact</button>
+    </nav>
+
+    <section id="doux" class="products-section active">
+        <div class="section-header">
+            <h2>🌙 Catégorie Doux</h2>
+            <p>Détente & Bien-être Premium</p>
+        </div>
+        
+        <div class="products-grid">
+            <div class="product-card" data-product="jaune-mousse">
+                <div class="product-image">
+                    <div class="image-placeholder">🧽</div>
+                    <div class="product-badge">Premium</div>
+                </div>
+                <div class="product-info">
+                    <h3>Jaune La Mousse</h3>
+                    <p class="product-desc">Texture mousseuse unique • Raffiné</p>
+                    <div class="product-prices">
+                        <span class="price">10g • 50€</span>
+                        <span class="price">100g • 400€</span>
+                    </div>
+                    <button class="btn-order" data-product="jaune-mousse">Commander</button>
+                </div>
+            </div>
+
+            <div class="product-card" data-product="static-frozen">
+                <div class="product-image">
+                    <div class="image-placeholder">❄️</div>
+                    <div class="product-badge">Glacé</div>
+                </div>
+                <div class="product-info">
+                    <h3>Static Frozen Hash</h3>
+                    <p class="product-desc">Hash glacé premium • Riche en trichomes</p>
+                    <div class="product-prices">
+                        <span class="price">5g • 50€</span>
+                        <span class="price">100g • 600€</span>
+                    </div>
+                    <button class="btn-order" data-product="static-frozen">Commander</button>
+                </div>
+            </div>
+
+            <!-- Ajoute les autres produits doux ici -->
+        </div>
+    </section>
+
+    <section id="festif" class="products-section">
+        <div class="section-header">
+            <h2>🎉 Catégorie Festif</h2>
+            <p>Énergie & Moments Spéciaux</p>
+        </div>
+        
+        <div class="products-grid">
+            <div class="product-card premium" data-product="cocaine-90">
+                <div class="product-image">
+                    <div class="image-placeholder">❄️</div>
+                    <div class="product-badge">0.90%</div>
+                    <div class="premium-badge">TOP</div>
+                </div>
+                <div class="product-info">
+                    <h3>Cocaine 🇳🇱 0.90%</h3>
+                    <p class="product-desc">Pureté 0.90% • Qualité garantie</p>
+                    <div class="product-prices">
+                        <span class="price">1g • 70€</span>
+                        <span class="price">100g • 2600€</span>
+                    </div>
+                    <button class="btn-order" data-product="cocaine-90">Commander</button>
+                </div>
+            </div>
+
+            <!-- Ajoute les autres produits festifs ici -->
+        </div>
+    </section>
+
+    <section id="contact" class="products-section">
+        <div class="section-header">
+            <h2>📱 Nous Contacter</h2>
+            <p>Support 7j/7 • Réponse rapide</p>
+        </div>
+        
+        <div class="contact-grid">
+            <div class="contact-card">
+                <div class="contact-icon">📱</div>
+                <h3>Telegram Direct</h3>
+                <p>Message instantané</p>
+                <button class="btn-contact" data-contact="telegram">@leChatNoir75IDF</button>
+            </div>
+
+            <div class="contact-card">
+                <div class="contact-icon">📞</div>
+                <h3>Signal</h3>
+                <p>Communication sécurisée</p>
+                <button class="btn-contact" data-contact="signal">Ouvrir Signal</button>
+            </div>
+        </div>
+    </section>
+
+    <div class="floating-cart">
+        <button id="cart-btn" class="cart-button">
+            🛒 <span id="cart-count">0</span>
+        </button>
+    </div>
+
+    <div id="order-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h3>📦 Finaliser la commande</h3>
+            <div id="order-summary"></div>
+            <button id="confirm-order" class="btn-confirm">📱 Envoyer sur Telegram</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
